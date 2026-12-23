@@ -74,6 +74,9 @@
     "websocket-driver": "^0.8.3"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/ibm-plex-serif": "^5.3.1",
     "@microsoft/docusaurus-plugin-application-insights": "^4.0.1",
     "@popperjs/core": "^2.11.8",
     "react-markdown": "^9.0.1",

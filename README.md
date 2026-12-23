@@ -13,6 +13,8 @@ npm start
 
 `npm run build` creates the static Docusaurus site in `build/`; `npm run serve` previews that build. `npm test -- --runInBand` runs the catalog tests.
 
+The site uses self-hosted IBM Plex fonts, distributed under the [SIL Open Font License](https://github.com/IBM/plex/blob/master/LICENSE.txt).
+
 ## Open and print recipes
 
 Click anywhere on a recipe card to open its details, or focus its View recipe button and press Enter or Space. The Ingredients and Instructions tabs each have a print button once their content loads. Printing includes only the selected tab, the recipe title and serving/time information, plus the current website URL and an Eat Your Plate copyright footer. Instructions include the photos alongside their steps, including when printed. The browser print dialog also supports saving to PDF.

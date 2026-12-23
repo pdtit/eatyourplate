@@ -34,7 +34,7 @@ export default function ShowcaseCard({ recipe }: { recipe: Recipe }): JSX.Elemen
       </div>
     </Card>
       <ThemeProvider theme={theme}>
-        <Panel headerText={recipe.title} isLightDismiss isOpen={isOpen} onDismiss={dismissPanel} closeButtonAriaLabel="Close recipe" type={PanelType.medium}>
+        <Panel className="recipe-details-panel" headerText={recipe.title} isLightDismiss isOpen={isOpen} onDismiss={dismissPanel} closeButtonAriaLabel="Close recipe" type={PanelType.medium}>
           <ShowcaseCardPanel recipe={recipe} />
         </Panel>
       </ThemeProvider>
