@@ -1,0 +1,57 @@
+[
+  {
+    "id": "everyday-bread",
+    "title": "Everyday crusty bread",
+    "description": "A golden, crackly loaf with a soft center. The kind that makes the whole kitchen smell like home.",
+    "tags": ["Bread"],
+    "time": 160,
+    "servings": "1 loaf",
+    "path": "recipes/everyday-bread",
+    "preview": "recipes/everyday-bread/finished.webp"
+  },
+  {
+    "id": "sunny-lemon-loaf",
+    "title": "Sunny lemon loaf",
+    "description": "A tender, bright lemon cake with a simple citrus glaze.",
+    "tags": ["Desserts"],
+    "time": 60,
+    "servings": "8 slices",
+    "path": "recipes/sunny-lemon-loaf",
+    "preview": "recipes/sunny-lemon-loaf/finished.webp"
+  },
+  {
+    "id": "herby-roast-chicken",
+    "title": "Herby roast chicken",
+    "description": "Golden chicken, lemon and herbs come together for a comforting dinner.",
+    "tags": ["Meat"],
+    "time": 55,
+    "servings": "4 servings",
+    "path": "recipes/herby-roast-chicken",
+    "preview": "recipes/herby-roast-chicken/finished.webp"
+  },
+  {
+    "id": "lemon-dill-salmon",
+    "title": "Lemon and dill salmon",
+    "description": "Flaky oven-baked salmon with fresh lemon and dill.",
+    "tags": ["Fish"],
+    "time": 25,
+    "servings": "2 servings",
+    "path": "recipes/lemon-dill-salmon",
+    "preview": "recipes/lemon-dill-salmon/finished.webp"
+  },
+  {
+    "id": "a-calmer-kitchen",
+    "title": "A calmer kitchen",
+    "description": "Simple habits for easier prep, a tidier workspace, and more relaxed cooking at home.",
+    "tags": ["Kitchen Tips"],
+    "path": "recipes/a-calmer-kitchen"
+  },
+  {
+    "id": "bobs-red-mill-artisan-bread-flour",
+    "title": "Bob's Red Mill Artisan Bread Flour",
+    "description": "An unbleached, unbromated bread flour with 12–14% protein, for rustic loaves, pizza dough, and everyday bread baking.",
+    "tags": ["Products"],
+    "path": "products/bobs-red-mill-artisan-bread-flour",
+    "preview": "https://bobs-redmill.transforms.svdcdn.com/production/product/PKO-Flours-and-Meals/P110960_BA5_ArtisanBreadFlour_v2_f.png?w=850&auto=compress%2Cformat&fit=max&dm=1787256960&s=59f6fbf4da58c8c476ee81203209ed7e"
+  }
+]
